@@ -180,4 +180,28 @@ title: Ingeniero de Software y Desarrollador Ruby on Rails
   </ol>
 
   <div style="height:8rem"></div>
+
+  <h2 class="subtitle">
+    Escritos recientes
+  </h2>
+
+  <div style="height:2rem"></div>
+
+  <ol class="recent-posts list-reset">
+    {% for post in site.posts limit: 3 %}
+      <li>
+        <a href="{{ post.url | relative_url }}" class="recent-posts__item">
+          <time class="recent-posts__date" datetime="{{ post.date | date_to_xmlschema }}">
+            {% include fecha.html date=post.date %}
+          </time>
+          <h3 class="recent-posts__title">{{ post.title }}</h3>
+          <p class="recent-posts__description">{{ post.description }}</p>
+        </a>
+      </li>
+    {% endfor %}
+  </ol>
+
+  <a href="{{ '/blog' | relative_url }}" class="recent-posts__more">Ver todos los escritos →</a>
+
+  <div style="height:8rem"></div>
 </section>
