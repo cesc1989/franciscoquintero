@@ -68,7 +68,7 @@
                 {% endif %}
               </div>
               <div class="project-section__image">
-                <img src="{{ section.image }}" alt="{{ project.name }} - imagen {{ forloop.index }}">
+                <img src="{{ section.image }}" alt="{{ section.alt | default: project.name | escape }}">
               </div>
             </div>
           {% endfor %}
