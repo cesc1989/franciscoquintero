@@ -2,7 +2,7 @@
 layout: posts
 title: Me Convierto en el Viejo Análogo
 category: general
-date: 2025-12-16 15:10:10:00 -05
+date: 2025-12-16 15:10:10 -05
 description: Crecí sin internet ni celular. Hoy rechazo el streaming, las redes sociales y los gadgets modernos. Me estoy convirtiendo en el viejo análogo.
 ---
 
